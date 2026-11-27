@@ -1,7 +1,4 @@
-# Evidencia 2: sobrescribir parametros por argumentos (sin recompilar)
-$ java -cp bin restaurant.Main config/base.properties dt=0.02 demandaDiaria=95 salida=salida_prueba
-=== Simulacion restaurante: pedidos e inventario === (2026-11-27 20:54:27)
-
+# Evidencia 2: sobrescribir parametros por argumentos 
 --- Escenario: base ---
 Parametros: demandaDiaria=95.00 capacidadCocina=100.00 ingredientesPorPedido=1.00 tiempoPreparacion=0.04 inventarioObjetivo=240.00 tiempoAjusteInventario=1.00 tiempoEntrega=2.00 dt=0.0200 horizonte=30.0 intervaloSalida=1.00
 Cola (pedidosPendientes):       inicial=20  final=0  maxima=20 (dia 0.00)
