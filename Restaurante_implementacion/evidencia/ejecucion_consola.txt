@@ -1,0 +1,46 @@
+=== Simulacion restaurante: pedidos e inventario === (2026-11-27 20:54:19)
+
+--- Escenario: base ---
+Parametros: demandaDiaria=80.00 capacidadCocina=100.00 ingredientesPorPedido=1.00 tiempoPreparacion=0.04 inventarioObjetivo=240.00 tiempoAjusteInventario=1.00 tiempoEntrega=2.00 dt=0.0100 horizonte=30.0 intervaloSalida=1.00
+Cola (pedidosPendientes):       inicial=20  final=0  maxima=20 (dia 0.00)
+En preparacion:             inicial=3  final=3
+Inventario:                 inicial=300  final=160  minimo=104 (dia 3.22)  maximo=300
+En transito:                inicial=0  final=160
+Crecimiento de la cola (ultimos 10 dias): 0.00 pedidos/dia
+Equilibrio teorico del inventario: 160.00 porciones
+Validacion de dt (dt=0.0100 vs dt=0.0050): dif. max = 0 unidades  -> CUMPLE (<5 % o <=2 unidades)
+Validacion base: cola final 0 -> CUMPLE; inventario final vs 160: 0.00 % -> CUMPLE (<5 %)
+Serie temporal escrita en: salida/base.csv
+
+--- Escenario: e1_demanda110 ---
+Parametros: demandaDiaria=110.00 capacidadCocina=100.00 ingredientesPorPedido=1.00 tiempoPreparacion=0.04 inventarioObjetivo=240.00 tiempoAjusteInventario=1.00 tiempoEntrega=2.00 dt=0.0100 horizonte=30.0 intervaloSalida=1.00
+Cola (pedidosPendientes):       inicial=20  final=320  maxima=320 (dia 29.95)
+En preparacion:             inicial=3  final=4
+Inventario:                 inicial=300  final=140  minimo=71 (dia 3.44)  maximo=300
+En transito:                inicial=0  final=200
+Crecimiento de la cola (ultimos 10 dias): 10.00 pedidos/dia
+Equilibrio teorico del inventario: 140.00 porciones
+Validacion de dt (dt=0.0100 vs dt=0.0050): dif. max = 0 unidades  -> CUMPLE (<5 % o <=2 unidades)
+Serie temporal escrita en: salida/e1_demanda110.csv
+
+--- Escenario: e2_objetivo120 ---
+Parametros: demandaDiaria=80.00 capacidadCocina=100.00 ingredientesPorPedido=1.00 tiempoPreparacion=0.04 inventarioObjetivo=120.00 tiempoAjusteInventario=1.00 tiempoEntrega=2.00 dt=0.0100 horizonte=30.0 intervaloSalida=1.00
+Cola (pedidosPendientes):       inicial=20  final=0  maxima=20 (dia 0.00)
+En preparacion:             inicial=3  final=3
+Inventario:                 inicial=300  final=40  minimo=0 (dia 3.92)  maximo=300
+En transito:                inicial=0  final=160
+Crecimiento de la cola (ultimos 10 dias): 0.00 pedidos/dia
+Equilibrio teorico del inventario: 40.00 porciones
+Validacion de dt (dt=0.0100 vs dt=0.0050): dif. max = 0 unidades  -> CUMPLE (<5 % o <=2 unidades)
+Serie temporal escrita en: salida/e2_objetivo120.csv
+
+--- Escenario: e3_entrega1 ---
+Parametros: demandaDiaria=80.00 capacidadCocina=100.00 ingredientesPorPedido=1.00 tiempoPreparacion=0.04 inventarioObjetivo=240.00 tiempoAjusteInventario=1.00 tiempoEntrega=1.00 dt=0.0100 horizonte=30.0 intervaloSalida=1.00
+Cola (pedidosPendientes):       inicial=20  final=0  maxima=20 (dia 0.00)
+En preparacion:             inicial=3  final=3
+Inventario:                 inicial=300  final=160  minimo=135 (dia 2.67)  maximo=300
+En transito:                inicial=0  final=80
+Crecimiento de la cola (ultimos 10 dias): 0.00 pedidos/dia
+Equilibrio teorico del inventario: 160.00 porciones
+Validacion de dt (dt=0.0100 vs dt=0.0050): dif. max = 0 unidades  -> CUMPLE (<5 % o <=2 unidades)
+Serie temporal escrita en: salida/e3_entrega1.csv
